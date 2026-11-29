@@ -1,0 +1,7 @@
+{
+    "version":  "0.1.0",
+    "installer":  "https://github.com/lpgdataanalyzer/lpgdataanalyzer.github.io/releases/download/v0.1.0/LPGDataAnalyzer-0.1.0-x64.msi",
+    "sha256":  "10E1716D66DE5225BE017FE0AE3E4F0702A7ED86FB37D0CF1CBA9C3317694514",
+    "notes_bg":  "- Първо издание като LPG Data Analyzer (досегашният LPGDbAnalyzer).\n- Инсталатор (MSI, самостоятелен – не изисква .NET): избор на език и папка, преки пътища в „Старт“ и на работния плот,\n  версията е в името на файла: LPGDataAnalyzer-\u003cверсия\u003e-x64.msi.\n- Базата данни на инсталираната програма е в %LOCALAPPDATA%\\LPG Data Analyzer\\Data\\lpg.db и се запазва при обновяване.\n- Меню „Помощ“: ръководство на български и английски (F1), проверка за обновления, „За програмата“ с имейл, сайт и\n  дарение по банков път.\n- Начален екран „Зареждане…“.\n- Автоматично обновяване от сайта (version.json); инсталаторът се проверява по SHA-256, преди да се пусне.\n- Сайт: https://lpgdataanalyzer.github.io/ (английски и български).",
+    "notes_en":  ""
+}

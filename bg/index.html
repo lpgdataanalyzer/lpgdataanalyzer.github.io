@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LPG Data Analyzer – безплатна програма за настройка на газови уредби (AEB) по реални логове</title>
+<meta name="description" content="Безплатна програма за Windows за настройка на горивната карта на газови многоточкови уредби по реални записи от каране: анализ на корекциите, нова карта с измерена точност, температурни таблици и запис в .ml8 за AEB.">
+<meta name="keywords" content="настройка на газова уредба, газ пропан бутан, AEB, горивна карта, ml8, корекции, калибриране, газов инжекцион, безплатна">
+
+<link rel="canonical" href="https://lpgdataanalyzer.github.io/bg/">
+<link rel="alternate" hreflang="en" href="https://lpgdataanalyzer.github.io/">
+<link rel="alternate" hreflang="bg" href="https://lpgdataanalyzer.github.io/bg/">
+<link rel="alternate" hreflang="x-default" href="https://lpgdataanalyzer.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LPG Data Analyzer">
+<meta property="og:title" content="LPG Data Analyzer – безплатна програма за настройка на газови уредби (AEB) по реални логове">
+<meta property="og:description" content="Безплатна програма за Windows за настройка на горивната карта на газови многоточкови уредби по реални записи от каране: анализ на корекциите, нова карта с измерена точност, температурни таблици и запис в .ml8 за AEB.">
+<meta property="og:url" content="https://lpgdataanalyzer.github.io/bg/">
+<meta property="og:image" content="https://lpgdataanalyzer.github.io/og-image.png">
+<meta property="og:locale" content="bg_BG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico">
+<link rel="stylesheet" href="../styles.css">
+<script src="../config.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LPG Data Analyzer","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","description":"Безплатна програма за Windows за настройка на горивната карта на газови многоточкови уредби по реални записи от каране: анализ на корекциите, нова карта с измерена точност, температурни таблици и запис в .ml8 за AEB.","url":"https://lpgdataanalyzer.github.io/bg/","image":"https://lpgdataanalyzer.github.io/og-image.png","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","name":"LPG Data Analyzer","email":"lpgdataanalyzer@gmail.com"}}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <img src="../logo.png" alt="LPG Data Analyzer logo"><b>LPG Data Analyzer</b>
+    <nav>
+      <a class="hide-sm" href="#features">Възможности</a>
+      <a class="hide-sm" href="#how">Как работи</a>
+      <a href="#download">Изтегли</a>
+      <a class="nav-donate js-support-link" href="#support">❤ Подкрепи</a>
+      <a class="lang" href="https://lpgdataanalyzer.github.io/" hreflang="en">EN</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Газовата карта, настроена по истинско каране</h1>
+      <p>Внеси логовете от софтуера на AEB, а програмата казва кои клетки на картата да се променят и с колко – и проверява сама доколко прогнозата е вярна, преди да я запишеш в контролера.</p>
+      <a class="btn primary js-download" href="https://github.com/lpgdataanalyzer/lpgdataanalyzer.github.io/releases/latest">⬇ Изтегли безплатно</a>
+      <a class="btn ghost" href="#features">Виж повече</a>
+      <div class="note">Windows 10 и 11 (64-bit), за многоточкови уредби AEB (напр. MP6C)</div>
+    </div>
+    <!-- Illustration: a gas fuel map in the program's heatmap colours; outlined cells = suggested corrections -->
+    <svg viewBox="0 0 480 300" role="img" aria-label="Fuel map">
+      <rect x="0" y="0" width="480" height="300" rx="14" fill="#0b2a44"/>
+      <g font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#9fc0dc" text-anchor="middle"><text x="74.0" y="36">700</text><text x="108.0" y="36">1100</text><text x="142.0" y="36">1500</text><text x="176.0" y="36">1900</text><text x="210.0" y="36">2300</text><text x="244.0" y="36">2700</text><text x="278.0" y="36">3100</text><text x="312.0" y="36">3600</text><text x="346.0" y="36">4100</text><text x="380.0" y="36">4700</text><text x="414.0" y="36">5400</text><text x="448.0" y="36">6200</text></g>
+      <g font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#9fc0dc"><text x="50" y="62.0" text-anchor="end">1.9</text><text x="50" y="88.0" text-anchor="end">2.6</text><text x="50" y="114.0" text-anchor="end">3.4</text><text x="50" y="140.0" text-anchor="end">4.3</text><text x="50" y="166.0" text-anchor="end">5.5</text><text x="50" y="192.0" text-anchor="end">7.0</text><text x="50" y="218.0" text-anchor="end">9.5</text><text x="50" y="244.0" text-anchor="end">15</text></g>
+      <rect x="58" y="46" width="32" height="24" rx="3" fill="#b7c6e2"/><rect x="92" y="46" width="32" height="24" rx="3" fill="#d5ddeb"/><rect x="126" y="46" width="32" height="24" rx="3" fill="#eaedf1"/><rect x="160" y="46" width="32" height="24" rx="3" fill="#f4f3f3"/><rect x="194" y="46" width="32" height="24" rx="3" fill="#f4f1f1"/><rect x="228" y="46" width="32" height="24" rx="3" fill="#f0f1f3"/><rect x="262" y="46" width="32" height="24" rx="3" fill="#e0e5ee"/><rect x="296" y="46" width="32" height="24" rx="3" fill="#cad5e7"/><rect x="330" y="46" width="32" height="24" rx="3" fill="#b1c2e0"/><rect x="364" y="46" width="32" height="24" rx="3" fill="#97afd8"/><rect x="398" y="46" width="32" height="24" rx="3" fill="#7f9dd1"/><rect x="432" y="46" width="32" height="24" rx="3" fill="#6a8dca"/><rect x="58" y="72" width="32" height="24" rx="3" fill="#d0d9e9"/><rect x="92" y="72" width="32" height="24" rx="3" fill="#e8ebf1"/><rect x="126" y="72" width="32" height="24" rx="3" fill="#f3efef"/><rect x="160" y="72" width="32" height="24" rx="3" fill="#f1e5e4"/><rect x="194" y="72" width="32" height="24" rx="3" fill="#f0e3e3"/><rect x="228" y="72" width="32" height="24" rx="3" fill="#f2e9e9"/><rect x="262" y="72" width="32" height="24" rx="3" fill="#f4f4f4"/><rect x="296" y="72" width="32" height="24" rx="3" fill="#e3e8ef"/><rect x="330" y="72" width="32" height="24" rx="3" fill="#d0d9e9"/><rect x="364" y="72" width="32" height="24" rx="3" fill="#bbcae3"/><rect x="398" y="72" width="32" height="24" rx="3" fill="#a7badd"/><rect x="432" y="72" width="32" height="24" rx="3" fill="#94acd7"/><rect x="58" y="98" width="32" height="24" rx="3" fill="#e3e8ef"/><rect x="92" y="98" width="32" height="24" rx="3" fill="#f4f1f1"/><rect x="126" y="98" width="32" height="24" rx="3" fill="#f0e1e0"/><rect x="160" y="98" width="32" height="24" rx="3" fill="#eed7d6"/><rect x="194" y="98" width="32" height="24" rx="3" fill="#edd3d2"/><rect x="228" y="98" width="32" height="24" rx="3" fill="#edd4d3"/><rect x="262" y="98" width="32" height="24" rx="3" fill="#efdbda"/><rect x="296" y="98" width="32" height="24" rx="3" fill="#f1e6e6"/><rect x="330" y="98" width="32" height="24" rx="3" fill="#f4f4f4"/><rect x="364" y="98" width="32" height="24" rx="3" fill="#e3e7ef"/><rect x="398" y="98" width="32" height="24" rx="3" fill="#d0d9e9"/><rect x="432" y="98" width="32" height="24" rx="3" fill="#bccbe3"/><rect x="58" y="124" width="32" height="24" rx="3" fill="#f3f4f4"/><rect x="92" y="124" width="32" height="24" rx="3" fill="#f0e3e2"/><rect x="126" y="124" width="32" height="24" rx="3" fill="#edd3d2"/><rect x="160" y="124" width="32" height="24" rx="3" fill="#eac6c5"/><rect x="194" y="124" width="32" height="24" rx="3" fill="#e8bebd"/><rect x="228" y="124" width="32" height="24" rx="3" fill="#e7bbb9"/><rect x="262" y="124" width="32" height="24" rx="3" fill="#e7bcba"/><rect x="296" y="124" width="32" height="24" rx="3" fill="#e9c2c1"/><rect x="330" y="124" width="32" height="24" rx="3" fill="#ebcdcc"/><rect x="364" y="124" width="32" height="24" rx="3" fill="#efdddc"/><rect x="398" y="124" width="32" height="24" rx="3" fill="#f4f0f0"/><rect x="432" y="124" width="32" height="24" rx="3" fill="#e3e7ef"/><rect x="58" y="150" width="32" height="24" rx="3" fill="#f2e8e7"/><rect x="92" y="150" width="32" height="24" rx="3" fill="#edd5d4"/><rect x="126" y="150" width="32" height="24" rx="3" fill="#e9c2c1"/><rect x="160" y="150" width="32" height="24" rx="3" fill="#e5b2b0"/><rect x="194" y="150" width="32" height="24" rx="3" fill="#e2a5a2"/><rect x="228" y="150" width="32" height="24" rx="3" fill="#e09c99"/><rect x="262" y="150" width="32" height="24" rx="3" fill="#df9895"/><rect x="296" y="150" width="32" height="24" rx="3" fill="#e09b98"/><rect x="330" y="150" width="32" height="24" rx="3" fill="#e2a4a2"/><rect x="364" y="150" width="32" height="24" rx="3" fill="#e5b4b2"/><rect x="398" y="150" width="32" height="24" rx="3" fill="#ebcac9"/><rect x="432" y="150" width="32" height="24" rx="3" fill="#f1e4e4"/><rect x="58" y="176" width="32" height="24" rx="3" fill="#eedad9"/><rect x="92" y="176" width="32" height="24" rx="3" fill="#e9c4c3"/><rect x="126" y="176" width="32" height="24" rx="3" fill="#e4aeac"/><rect x="160" y="176" width="32" height="24" rx="3" fill="#df9895"/><rect x="194" y="176" width="32" height="24" rx="3" fill="#db8682"/><rect x="228" y="176" width="32" height="24" rx="3" fill="#d77874"/><rect x="262" y="176" width="32" height="24" rx="3" fill="#d6716c"/><rect x="296" y="176" width="32" height="24" rx="3" fill="#d6726d"/><rect x="330" y="176" width="32" height="24" rx="3" fill="#d87b78"/><rect x="364" y="176" width="32" height="24" rx="3" fill="#dd8e8b"/><rect x="398" y="176" width="32" height="24" rx="3" fill="#e3a8a6"/><rect x="432" y="176" width="32" height="24" rx="3" fill="#eac8c6"/><rect x="58" y="202" width="32" height="24" rx="3" fill="#eac9c8"/><rect x="92" y="202" width="32" height="24" rx="3" fill="#e4b0ae"/><rect x="126" y="202" width="32" height="24" rx="3" fill="#de9491"/><rect x="160" y="202" width="32" height="24" rx="3" fill="#d87975"/><rect x="194" y="202" width="32" height="24" rx="3" fill="#d2625d"/><rect x="228" y="202" width="32" height="24" rx="3" fill="#ce504b"/><rect x="262" y="202" width="32" height="24" rx="3" fill="#cc4742"/><rect x="296" y="202" width="32" height="24" rx="3" fill="#cc4943"/><rect x="330" y="202" width="32" height="24" rx="3" fill="#cf5550"/><rect x="364" y="202" width="32" height="24" rx="3" fill="#d56c68"/><rect x="398" y="202" width="32" height="24" rx="3" fill="#dc8b88"/><rect x="432" y="202" width="32" height="24" rx="3" fill="#e5b0ae"/><rect x="58" y="228" width="32" height="24" rx="3" fill="#e6b5b3"/><rect x="92" y="228" width="32" height="24" rx="3" fill="#de9693"/><rect x="126" y="228" width="32" height="24" rx="3" fill="#d77571"/><rect x="160" y="228" width="32" height="24" rx="3" fill="#cf5550"/><rect x="194" y="228" width="32" height="24" rx="3" fill="#c93a34"/><rect x="228" y="228" width="32" height="24" rx="3" fill="#c8342e"/><rect x="262" y="228" width="32" height="24" rx="3" fill="#c8342e"/><rect x="296" y="228" width="32" height="24" rx="3" fill="#c8342e"/><rect x="330" y="228" width="32" height="24" rx="3" fill="#c8342e"/><rect x="364" y="228" width="32" height="24" rx="3" fill="#ce4f4a"/><rect x="398" y="228" width="32" height="24" rx="3" fill="#d77470"/><rect x="432" y="228" width="32" height="24" rx="3" fill="#e09e9b"/><rect x="159" y="97" width="34" height="26" rx="4" fill="none" stroke="#ffd60a" stroke-width="2.5"/><rect x="193" y="97" width="34" height="26" rx="4" fill="none" stroke="#ffd60a" stroke-width="2.5"/><rect x="193" y="123" width="34" height="26" rx="4" fill="none" stroke="#ffd60a" stroke-width="2.5"/><rect x="295" y="175" width="34" height="26" rx="4" fill="none" stroke="#ffd60a" stroke-width="2.5"/><rect x="329" y="175" width="34" height="26" rx="4" fill="none" stroke="#ffd60a" stroke-width="2.5"/><rect x="329" y="201" width="34" height="26" rx="4" fill="none" stroke="#ffd60a" stroke-width="2.5"/><rect x="397" y="71" width="34" height="26" rx="4" fill="none" stroke="#ffd60a" stroke-width="2.5"/>
+      <text x="58" y="276" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#ffd60a">■</text>
+      <text x="74" y="276" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#dbe8f4">клетки, които новата карта коригира</text>
+    </svg>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <h2>От лога до новата карта</h2>
+    <p class="lead">За хора, които сами настройват газовата си уредба и искат числа, а не усещане.</p>
+    <div class="grid">
+      <div class="card"><div class="ico">🗂️</div><h3>База с всичко</h3><p>Автомобили, конфигурации .ml8 и всеки ред от всеки лог – анализът може да се смени, без да внасяш наново.</p></div>
+      <div class="card"><div class="ico">🎯</div><h3>Нова карта</h3><p>От бързите корекции, с налягането на редуктора, интерполацията на контролера и закъснението на OBD.</p></div>
+      <div class="card"><div class="ico">📏</div><h3>Измерена точност</h3><p>Всеки лог се скрива и се предсказва от останалите: виждаш колко от корекциите новата карта би премахнала.</p></div>
+      <div class="card"><div class="ico">🌡️</div><h3>Температурни таблици</h3><p>Таблиците за газ и редуктор, изчислени заедно и закръглени до цели числа, както ги приема контролерът.</p></div>
+      <div class="card"><div class="ico">💾</div><h3>Запис в .ml8</h3><p>Новата карта влиза в копие на конфигурацията; файлът се прочита обратно и се проверява.</p></div>
+      <div class="card"><div class="ico">📈</div><h3>Напредък</h3><p>Сравни две карти и логовете им, разгледай корекциите по температура, налягане, обороти и натоварване.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="alt">
+  <div class="wrap">
+    <h2>Как работи</h2>
+    <p class="lead">Три стъпки, които се повтарят, докато корекциите станат малки.</p>
+    <div class="steps">
+      <div><b>Внеси</b><br>Конфигурацията .ml8 от контролера и логовете, записани с нея в софтуера на AEB.</div>
+      <div><b>Анализирай</b><br>Предскажи картата, виж точността и пропуснатите четения с причината за всяко.</div>
+      <div><b>Запиши и карай</b><br>Изнеси новия .ml8, сравни го в софтуера на AEB, запиши го в контролера и събери нови логове.</div>
+    </div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap download">
+    <h2>Изтегли LPG Data Analyzer</h2>
+    <p class="lead">Безплатна. Един инсталационен файл, без нужда от друг софтуер; обновява се сама.</p>
+    <a class="btn primary js-download" href="https://github.com/lpgdataanalyzer/lpgdataanalyzer.github.io/releases/latest">⬇ Изтегли за Windows <span class="js-version"></span></a>
+    <div class="req js-soon">Инсталационният файл идва скоро.</div>
+    <div class="req">Windows 10 или 11, 64-bit; около 300 MB място</div>
+    <p class="caution">Всяка промяна в контролера е на твоя отговорност: пази оригиналната конфигурация и проверявай поведението на автомобила.</p>
+  </div>
+</section>
+
+<section id="support" class="alt js-support">
+  <div class="wrap">
+    <div class="support">
+      <p><b>Подкрепи проекта</b><br>LPG Data Analyzer е безплатна. Ако ти е спестила време или гориво, можеш да подкрепиш развитието ѝ.</p>
+      <a class="btn warm js-donate" href="#">☕ Buy Me a Coffee</a>
+    </div>
+    <div class="bank js-bank">
+      <img class="qr" src="../donate-qr.png" width="170" height="170"
+           alt="SEPA QR code" title="SEPA QR (EPC)">
+      <b>Банков превод (SEPA, в евро)</b>
+      <dl>
+        <dt>Получател</dt><dd class="js-recipient"></dd>
+        <dt>IBAN</dt><dd><code class="js-iban"></code> <button type="button" class="copy js-copy-iban">Копирай</button></dd>
+        <dt>BIC</dt><dd><code class="js-bic"></code></dd>
+        <dt>Банка</dt><dd class="js-bank-name"></dd>
+        <dt>Основание</dt><dd>Дарение LPG Data Analyzer</dd>
+      </dl>
+      <p class="qr-note">Сканирай QR кода с банковото приложение на телефона – много банки в Европа попълват превода сами.</p>
+      <p class="phone-note">На телефон: натисни „Копирай“ до IBAN и го постави в банковото си приложение.</p>
+    </div>
+    <p class="disclaimer">Даренията са изцяло доброволни. Те не дават право на собственост или други права върху програмата и не са плащане за услуга – LPG Data Analyzer остава безплатна за всички.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span class="js-year"></span> LPG Data Analyzer</span>
+    <span>Връзка: <a class="js-email" href="#"></a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var c = window.LPGDA || {};
+  document.querySelectorAll(".js-download").forEach(function (a) { if (c.downloadUrl) { a.href = c.downloadUrl; } });
+  document.querySelectorAll(".js-soon").forEach(function (e) { e.style.display = c.downloadUrl ? "none" : ""; });
+  document.querySelectorAll(".js-version").forEach(function (e) { e.textContent = c.version ? "(" + c.version + ")" : ""; });
+
+  var bank = c.iban && c.iban.length > 0;
+  if (!c.donateUrl && !bank) { document.querySelectorAll(".js-support, .js-support-link").forEach(function (e) { e.style.display = "none"; }); }
+  document.querySelectorAll(".js-donate").forEach(function (a) {
+    if (c.donateUrl) { a.href = c.donateUrl; a.target = "_blank"; a.rel = "noopener"; } else { a.style.display = "none"; }
+  });
+  document.querySelectorAll(".js-bank").forEach(function (e) { e.style.display = bank ? "" : "none"; });
+  document.querySelectorAll(".js-recipient").forEach(function (e) { e.textContent = c.recipient || ""; });
+  document.querySelectorAll(".js-iban").forEach(function (e) { e.textContent = c.iban || ""; });
+  document.querySelectorAll(".js-bic").forEach(function (e) { e.textContent = c.bic || ""; });
+  document.querySelectorAll(".js-bank-name").forEach(function (e) { e.textContent = c.bank || ""; });
+  document.querySelectorAll(".js-copy-iban").forEach(function (b) {
+    b.addEventListener("click", function () {
+      if (navigator.clipboard) { navigator.clipboard.writeText((c.iban || "").replace(/\s/g, "")); b.textContent = "✓"; }
+    });
+  });
+
+  document.querySelectorAll(".js-email").forEach(function (a) { a.href = "mailto:" + c.email; a.textContent = c.email; });
+  document.querySelectorAll(".js-year").forEach(function (e) { e.textContent = new Date().getFullYear(); });
+})();
+</script>
+</body>
+</html>
