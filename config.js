@@ -2,9 +2,9 @@
 // The program has the same values in LPGDbAnalyzer/Services/AppLinks.cs; tests/LPG.Tests/WebsiteTests checks they agree.
 // Empty values hide the matching buttons.
 window.LPGDA = {
-  version: "0.2.0",
+  version: "0.2.1",
   // Set by Release.cmd, e.g. "https://github.com/lpgdataanalyzer/lpgdataanalyzer.github.io/releases/latest/download/LPGDataAnalyzer-0.1.0-x64.msi"
-  downloadUrl: "https://github.com/lpgdataanalyzer/lpgdataanalyzer.github.io/releases/latest/download/LPGDataAnalyzer-0.2.0-x64.msi",
+  downloadUrl: "https://github.com/lpgdataanalyzer/lpgdataanalyzer.github.io/releases/latest/download/LPGDataAnalyzer-0.2.1-x64.msi",
   // Donation page, e.g. "https://ko-fi.com/yourname"
   donateUrl: "",
   // Bank transfer (SEPA, euro); an empty IBAN hides the bank details.
