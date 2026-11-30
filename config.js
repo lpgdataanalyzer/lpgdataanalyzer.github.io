@@ -14,3 +14,38 @@ window.LPGDA = {
   bank: "TBI Bank EAD",
   email: "lpgdataanalyzer@gmail.com",
 };
+
+  // Public GitHub popularity statistics
+  var repo = "lpgdataanalyzer/lpgdataanalyzer.github.io";
+
+  fetch("https://api.github.com/repos/" + repo)
+    .then(function (response) {
+      if (!response.ok) throw new Error("GitHub API unavailable");
+      return response.json();
+    })
+    .then(function (data) {
+      var stars = document.getElementById("stat-stars");
+      if (stars) {
+        stars.textContent = data.stargazers_count.toLocaleString();
+      }
+    })
+    .catch(function () {});
+
+  fetch("https://api.github.com/repos/" + repo + "/releases?per_page=100")
+    .then(function (response) {
+      if (!response.ok) throw new Error("GitHub API unavailable");
+      return response.json();
+    })
+    .then(function (releases) {
+      var total = releases.reduce(function (sum, release) {
+        return sum + (release.assets || []).reduce(function (n, asset) {
+          return n + asset.download_count;
+        }, 0);
+      }, 0);
+
+      var downloads = document.getElementById("stat-downloads");
+      if (downloads) {
+        downloads.textContent = total.toLocaleString();
+      }
+    })
+    .catch(function () {});
