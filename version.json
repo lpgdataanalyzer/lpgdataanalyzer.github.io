@@ -1,7 +1,7 @@
 {
-    "version":  "0.2.1",
-    "installer":  "https://github.com/lpgdataanalyzer/lpgdataanalyzer.github.io/releases/download/v0.2.1/LPGDataAnalyzer-0.2.1-x64.msi",
-    "sha256":  "209059E10FAAC52A163EB2CB55EDCC7FB3C22A75597C70C29C3C2FFC2136C406",
-    "notes_bg":  "- Поправки и подобрения.",
+    "version":  "0.2.2",
+    "installer":  "https://github.com/lpgdataanalyzer/lpgdataanalyzer.github.io/releases/download/v0.2.2/LPGDataAnalyzer-0.2.2-x64.msi",
+    "sha256":  "BA36E7E3A196A5CCDCF487A9F6BEEC80E69B4F3C8B1B493A36EB632E558A0013",
+    "notes_bg":  "- Protect user settings with Windows DPAPI encryption\n- Hide can donate in pro version. Optimize debug mode licensing.",
     "notes_en":  ""
 }
